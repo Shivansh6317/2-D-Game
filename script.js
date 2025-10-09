@@ -360,7 +360,7 @@ function restart() {
 }
 
 Promise.all([
-    loadImage('character.gif').catch(() => null),
+    loadImage('characters.gif').catch(() => null),
     loadImage('./platform.jpg').catch(() => null),
     loadImage('./coins.png').catch(() => null),
     loadImage('./enemy.png').catch(() => null),
